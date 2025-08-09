@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_wifi_off">
+
+    <target
+        android:name="wifi_group"
+        android:animation="@animator/wifi_pulse" />
+
+</animated-vector>
